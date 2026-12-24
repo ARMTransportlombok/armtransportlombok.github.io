@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ARM Transport Lombok - private transportation, airport transfers, and island tours in Lombok, Indonesia.">
+<title>ARM Transport Lombok | Explore Lombok with Comfort</title>
+<style>
+:root{--navy:#10283f;--blue:#176b87;--gold:#e6b85c;--ink:#182633;--muted:#667784;--cream:#f7f5ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.container{width:min(1120px,90%);margin:auto}
+header{position:absolute;z-index:5;top:0;left:0;width:100%;color:#fff}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:1px}.logo{width:43px;height:43px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:17px}.brand small{display:block;font-size:10px;letter-spacing:2.5px;font-weight:500;color:#d5e0e6}.links{display:flex;gap:27px;font-size:13px;font-weight:700}.links a:hover{color:var(--gold)}.nav-cta{border:1px solid #ffffff9c;padding:10px 17px;border-radius:30px;font-size:12px;font-weight:700}
+.hero{min-height:690px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(7,26,42,.88),rgba(7,26,42,.55) 55%,rgba(7,26,42,.18)),url('https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{padding-top:80px;max-width:690px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.05;margin:17px 0 20px;letter-spacing:-2px}.hero p{font-size:17px;color:#e1e9ed;max-width:560px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:5px;font-size:13px;font-weight:800;transition:.2s}.btn-gold{background:var(--gold);color:#14283a}.btn-outline{border:1px solid #ffffff9c;color:white}.btn:hover{transform:translateY(-2px)}
+.trust{background:var(--navy);color:#fff}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0;text-align:center}.trust strong{display:block;color:var(--gold);font-size:14px}.trust span{font-size:12px;color:#c7d3da}
+section{padding:85px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(30px,4vw,42px);line-height:1.15;margin:10px 0 13px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.services{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;padding:29px 26px;border-radius:9px;box-shadow:0 10px 35px #10283f0b}.card-icon{width:48px;height:48px;border-radius:12px;background:#eaf3f5;display:grid;place-items:center;font-size:23px}.card h3{margin:19px 0 8px;color:var(--navy);font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-photo{min-height:420px;border-radius:10px;background:url('https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative}.photo-note{position:absolute;bottom:20px;left:20px;background:#fff;padding:16px 20px;border-radius:7px;box-shadow:0 8px 25px #0002}.photo-note strong{display:block;color:var(--navy)}.photo-note span{font-size:12px;color:var(--muted)}.about-copy p{color:var(--muted)}.ticks{padding:0;list-style:none;margin:22px 0}.ticks li{margin:10px 0;font-size:14px}.ticks li:before{content:"✓";color:var(--blue);font-weight:900;margin-right:10px}
+.destinations{background:#f7f5ef}.destination-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.destination{height:245px;border-radius:9px;overflow:hidden;position:relative;background-size:cover;background-position:center}.destination:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(4,20,32,.8))}.destination span{position:absolute;z-index:1;bottom:18px;left:18px;color:white;font-weight:800;font-size:17px}
+.booking{background:var(--navy);color:#fff;text-align:center}.booking h2{color:#fff}.booking p{color:#d0dbe1;max-width:600px;margin:0 auto}.booking .btn{margin-top:25px}
+footer{background:#091b2b;color:#d4dfe5;padding:35px 0}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-brand{font-weight:800;color:white}.footer-brand small{display:block;color:#9eb0bb;font-weight:400;font-size:11px;letter-spacing:2px}.copyright{font-size:12px;color:#9eb0bb}
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:8;background:#20b96b;color:white;border-radius:50px;padding:14px 19px;font-size:13px;font-weight:800;box-shadow:0 7px 24px #0003}
+@media(max-width:800px){.links{display:none}.hero{min-height:640px}.cards{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:30px}.about-photo{min-height:330px}.destination-grid{grid-template-columns:1fr 1fr}.trust-grid{grid-template-columns:1fr;gap:12px}.trust-grid>div{display:flex;justify-content:center;gap:8px;align-items:center}.footer-row{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero h1{letter-spacing:-1px}.hero p{font-size:15px}.destination{height:190px}.nav-cta{padding:9px 12px}.brand{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="logo">ARM</span><span>ARM TRANSPORT<small>LOMBOK · INDONESIA</small></span></a>
+<nav class="links"><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#about">ABOUT</a><a href="#destinations">DESTINATIONS</a><a href="#contact">CONTACT</a></nav>
+<a class="nav-cta" href="https://wa.me/6285161763804?text=Hello%20ARM%20Transport%2C%20I%20would%20like%20to%20make%20a%20booking." target="_blank" rel="noopener">BOOK A RIDE ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-content">
+<div class="eyebrow">Your journey, our commitment</div>
+<h1>Discover Lombok.<br>Travel with Comfort.</h1>
+<p>Reliable private transport and personalized island journeys. Enjoy Lombok at your own pace with a local team you can count on.</p>
+<div class="actions"><a class="btn btn-gold" href="https://wa.me/6285161763804?text=Hello%2C%20I%20would%20like%20to%20book%20ARM%20Transport." target="_blank" rel="noopener">BOOK YOUR RIDE ↗</a><a class="btn btn-outline" href="#services">EXPLORE OUR SERVICES</a></div>
+</div></section>
+<div class="trust"><div class="container trust-grid"><div><strong>PRIVATE & FLEXIBLE</strong><span>Travel on your own schedule</span></div><div><strong>LOCAL KNOWLEDGE</strong><span>Discover Lombok with local insight</span></div><div><strong>PERSONAL SERVICE</strong><span>Friendly support from pickup to drop-off</span></div></div></div>
+<section class="services" id="services"><div class="container"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Transport made simple</h2><p>From airport arrivals to full-day island adventures, choose the service that fits your journey.</p></div>
+<div class="cards">
+<article class="card"><div class="card-icon">✈️</div><h3>Airport Transfer</h3><p>Convenient pickup and drop-off from Lombok International Airport to your hotel, villa, or destination.</p></article>
+<article class="card"><div class="card-icon">🚙</div><h3>Private Car & Driver</h3><p>Enjoy a comfortable private vehicle with a driver for flexible trips, business visits, or a day exploring the island.</p></article>
+<article class="card"><div class="card-icon">🏝️</div><h3>Private Island Tour</h3><p>Explore Lombok's beaches, waterfalls, villages, viewpoints, and hidden gems with a journey planned around you.</p></article>
+<article class="card"><div class="card-icon">🧳</div><h3>Hotel & Port Transfer</h3><p>Door-to-door transfers between hotels, harbors, and popular departure points around Lombok.</p></article>
+<article class="card"><div class="card-icon">🗺️</div><h3>Custom Trip</h3><p>Have a special route in mind? Tell us your plan and we will help arrange your transportation.</p></article>
+<article class="card"><div class="card-icon">🤝</div><h3>Travel Assistance</h3><p>Local assistance and practical travel support to help make your time in Lombok smoother.</p></article>
+</div></div></section>
+<section id="about"><div class="container about-grid"><div class="about-photo"><div class="photo-note"><strong>Explore more, worry less.</strong><span>Your local transport partner in Lombok</span></div></div><div class="about-copy"><div class="eyebrow">Welcome to ARM</div><h2>More than just a ride.</h2><p>ARM Transport Lombok is here to make getting around the island easy, comfortable, and convenient. Whether you are visiting for a short holiday or planning a longer adventure, we help connect you with the places and experiences that make Lombok special.</p><ul class="ticks"><li>Private transportation tailored to your itinerary</li><li>Flexible pickup and drop-off arrangements</li><li>Local knowledge of Lombok routes and destinations</li><li>Easy booking and communication via WhatsApp</li></ul><a class="btn btn-gold" style="background:var(--navy);color:white" href="https://wa.me/6285161763804?text=Hello%20ARM%20Transport%2C%20I%20would%20like%20to%20ask%20about%20your%20services." target="_blank" rel="noopener">TALK TO OUR TEAM ↗</a></div></div></section>
+<section class="destinations" id="destinations"><div class="container"><div class="section-head"><div class="eyebrow">Find your island escape</div><h2>Discover Lombok highlights</h2><p>Ask us about transport to these destinations and more.</p></div>
+<div class="destination-grid">
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=700&q=80')"><span>Kuta Mandalika</span></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80')"><span>Senggigi & Beaches</span></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80')"><span>Mount Rinjani Area</span></div>
+<div class="destination" style="background-image:url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=700&q=80')"><span>The Gili Islands</span></div>
+</div></div></section>
+<section class="booking" id="contact"><div class="container"><div class="eyebrow">Let's plan your journey</div><h2>Ready to explore Lombok?</h2><p>Send us your travel date, pickup location, destination, and number of passengers. Our team will get back to you with the details.</p><a class="btn btn-gold" href="https://wa.me/6285161763804?text=Hello%20ARM%20Transport%2C%20I%20would%20like%20to%20request%20a%20transport%20quotation.%0A%0ADate%3A%0APickup%3A%0ADestination%3A%0APassengers%3A" target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a></div></section>
+</main>
+<footer><div class="container footer-row"><div class="footer-brand">ARM TRANSPORT LOMBOK<small>YOUR LOCAL JOURNEY PARTNER</small></div><div class="copyright">© 2026 ARM Transport Lombok. All rights reserved.</div></div></footer>
+<a class="float-wa" href="https://wa.me/6285161763804?text=Hello%20ARM%20Transport%2C%20I%20need%20transport%20information." target="_blank" rel="noopener">☏ WhatsApp Booking</a>
+</body></html>
